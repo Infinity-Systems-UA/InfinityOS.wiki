@@ -8,7 +8,7 @@ Infinity OS exposes a minimal kernel API. Most standard JS globals (`alert`, `pr
  
 These are available directly by name in JS files and in the Terminal. In HTML apps, use the getter functions below.
  
-| Getter (HTML) | Variable | Returns |
+| Getter (used in HTML apps) | Variable (used in JS apps) | Returns |
 |---|---|---|
 | `getFs()` | `fs` | Mounted filesystem array |
 | `getDB()` | `DB_NAME` | Current database name |
