@@ -72,13 +72,12 @@ A 2D top-down action game (~300KB). Supports keyboard, gamepad, and touch contro
  
 - **SaveState™ 1.2** keeps saves stable across reinstalls (1.9 KB per save).
 - A dedicated resolution settings menu is planned for a future update.
+
 ### VoxelCraft 1.8
  
 A 3D voxel game. For best performance, reduce the map generation size in the settings. Supports keyboard, gamepad, and touch controls. A map generation settings menu is planned.
  
-### Google Gemini (Infinity Store)
- 
-The Gemini AI assistant, ported for Infinity OS with system integrations. Useful for automating code writing, file creation, and private conversations.
+
  
 ---
  
