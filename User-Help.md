@@ -16,7 +16,7 @@ You can customize what columns appear — by default only the filename is shown,
  
 To set a wallpaper, right-click any image file in Files and choose **Set as wallpaper**.
  
-### Infinity Browser
+### Web Browser
  
 A full browser with a built-in **3-layer proxy** and **Infinity Search** — a search engine with no content filters or censorship.
  
@@ -24,10 +24,7 @@ A full browser with a built-in **3-layer proxy** and **Infinity Search** — a s
  
 Runs JavaScript directly. Use it to install packages, clone repositories, run Node scripts, and interact with the filesystem via kernel commands. See [Developer Docs](Docs) for the full command reference.
  
-### OpenF
- 
-Opens and edits: `.txt`, `.md`, `.docx`, `.rtf`. Views photos and videos. Plays audio.
- 
+
 ### Settings
  
 System-wide configuration. Customize:
@@ -50,7 +47,7 @@ A P2P messenger. No account or registration needed — you get a **peerID** on f
 - Add users to contacts to label them by name.
 - Notifications from unknown peers show a red envelope icon, no sound.
 - Notifications from contacts show a yellow envelope icon with sound.
-File size: **64 KB** (including inline notification sounds and icons).
+File size: **70 KB** (including inline notification sounds and icons).
  
 ### Infinity Wallet
  
@@ -105,11 +102,6 @@ Open **Infinity Store** from the desktop or system menu. Browse or search for an
 2. Run: `npmInstall("library-name")`
 3. Create a `.js` file, import with `require("library-name")`, then run it with `node("your-file.js")`.
 4. If the library isn't found, run `npmUpdate()` or restart Infinity OS.
----
- 
-## Notifications and sound
- 
-Infinity OS uses adapted JS notification APIs. Apps that integrate with the system (Infinity Texts, Infinity Wallet) use standard notification sounds and system-level display — you don't need to keep apps in focus to receive alerts.
  
 ---
  
@@ -117,5 +109,5 @@ Infinity OS uses adapted JS notification APIs. Apps that integrate with the syst
  
 Files are saved on the **Infinity_OS_FS** partition by default. You can create additional partitions to isolate data between apps or projects. The **configuration drive** stores settings as key-value pairs and persists them across reboots and app reinstalls.
  
-The encrypted filesystem (**inffs26**) is not visible to the host OS or any other operating system. Your data cannot be read outside of Infinity OS.
+The encrypted filesystem (**inffs26**) is not visible to the host OS or any other operating system by default. Your data cannot be read outside of Infinity OS.
  
