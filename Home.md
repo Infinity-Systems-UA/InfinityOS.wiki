@@ -10,7 +10,7 @@ The core philosophy: *an OS that works for the user, not against them* — built
  
 - **Encrypted filesystem (inffs26)** — invisible to the host OS and kernel. Your files stay yours.
 - **Built-in 3-layer proxy** — in the browser, in the system, and across apps.
-- **No-filter app store** — [Infinity Store](https://github.com/InfinitySystems/infinity-store) distributes apps without legal or ethical content restrictions.
+- **No-filter app store** — Infinity Store]distributes apps without legal or ethical content restrictions.
 - **Familiar UI** — window manager with Windows-like behavior, double-click to maximize, right-side controls, color-coded buttons with hover icons. Supports `.theme` files from Windows 95 through 11 (Classic and Aero).
 - **Full input support** — desktop (keyboard + mouse), touch, and gamepad across the platform.
 - **No SDK required** — standard JS globals (`alert`, `prompt`, `confirm`, `console`, `Notification`) are adapted to the window manager at runtime.
