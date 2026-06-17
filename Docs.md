@@ -10,17 +10,17 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
  
 | Getter (used in HTML apps) | Variable (used in JS apps) | Returns |
 |---|---|---|
-| `getFs()` | `fs` | Mounted filesystem array |
-| `getDB()` | `DB_NAME` | Current database name |
-| `getFileTypes()` | `FILE_TYPES` | Registered MIME types |
-| `getMasterVolume()` | `vol` | Master volume level |
-| `getShortcuts()` | `currentKeyboardLayout` | Active keyboard shortcuts |
-| `getNotification()` | `notificationAPI` | Notification API instance |
-| `getCurrLang()` | `currentLang` | Active UI language |
-| `getCurrDLang()` | `dateLang` | Active date/time locale |
-| `getDevProps()` | `devProps` | Device properties |
-| `getIcns()` | `icns` | System icon set |
-| `getFonts()` | `fonts` | Loaded fonts |
+| `parent.getFs()` | `fs` | Mounted filesystem array |
+| `parent.getDB()` | `DB_NAME` | Current database name |
+| `parent.getFileTypes()` | `FILE_TYPES` | Registered MIME types |
+| `parent.getMasterVolume()` | `vol` | Master volume level |
+| `parent.getShortcuts()` | `currentKeyboardLayout` | Active keyboard shortcuts |
+| `parent.getNotification()` | `notificationAPI` | Notification API instance |
+| `parent.getCurrLang()` | `currentLang` | Active UI language |
+| `parent.getCurrDLang()` | `dateLang` | Active date/time locale |
+| `parent.getDevProps()` | `devProps` | Device properties |
+| `parent.getIcns()` | `icns` | System icon set |
+| `parent.getFonts()` | `fonts` | Loaded fonts |
  
 ---
  
