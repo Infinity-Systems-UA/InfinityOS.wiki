@@ -20,9 +20,9 @@ The core philosophy: *an OS that works for the user, not against them* — built
  
 Infinity OS ships with a growing suite of first-party apps:
  
-| App | Description |
+| App/Function | Description |
 |---|---|
-| **Files** | File manager supporting LS and IDB media types |
+| **Files** | File manager supporting LS and IDB drive types. Includes editing and file viewing function - Openf|
 | **OpenF** | Editor and viewer for txt, md, docx, rtf, images, video, audio |
 | **Calculator** | System calculator |
 | **Clock** | System clock |
