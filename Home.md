@@ -1,6 +1,6 @@
 # Infinity OS
  
-**Infinity OS** is a browser-based operating system built on a JS/HTML/CSS stack running on a Linux kernel. It is a standalone software product developed by Infinity Systems, with development of the current implementation starting on **October 12, 2025**.
+**Infinity OS** is a web-based operating system built on a JS/HTML/CSS stack running on a Linux kernel. It is a standalone software product developed by Infinity Systems, with development of the current implementation starting on **October 12, 2025**.
  
 The core philosophy: *an OS that works for the user, not against them* — built around simplicity, privacy, and security by design.
  
