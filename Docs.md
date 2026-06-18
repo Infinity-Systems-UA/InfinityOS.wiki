@@ -14,7 +14,7 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 | `parent.getDB()` | `DB_NAME` | Current drive name |
 | - | `LAST_DB` | Last drive name |
 | `parent.getWM()` | wm | Window manager object (Mostly used in JS) |
-| `parent.getWBtheme()` | `wbthene` | Theme type used when creating window (mostly in JS)|
+| `parent.getWBtheme()` | `wbtheme` | Theme type used when creating window (mostly in JS)|
 | `parent.getFileTypes()` | FILE_TYPES | Registered MIME types |
 | `parent.getMasterVolume()` | `vol` | Master volume level |
 | `parent.getShortcuts()` | `currentKeyboardLayout` | Active keyboard shortcuts |
