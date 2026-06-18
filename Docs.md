@@ -137,22 +137,6 @@ SafeShutdown({ restart: true });  // Restart
  
 ---
  
-## Porting an app
- 
-Infinity OS adapts the following JS globals at runtime — no changes needed:
- 
-- `alert(msg)`
-- `await prompt(msg)`
-- `await confirm(msg)`
-- `console.log/warn/error()`
-- `new Notification(title, options)`
-- `print()`
-The only thing to update is **file access**. Replace any native filesystem calls with the kernel file API shown above.
- 
-**Supported executable formats:** HTML, JS, Node JS (via Terminal).
- 
----
- 
 ## Installing apps
  
 ### From a URL (browser download)
