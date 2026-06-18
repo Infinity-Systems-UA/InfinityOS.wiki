@@ -1,6 +1,6 @@
 # Infinity OS
  
-**Infinity OS** is a web-based operating system built on a JS/HTML/CSS stack running on a Linux kernel. It is a standalone software product developed by Infinity Systems, with development of the current implementation starting on **October 12, 2025**.
+**Infinity OS** is a web-based operating system built on a JS/HTML/CSS stack. It is a standalone software product developed by Infinity Systems, with development of the current implementation starting on **October 12, 2025**.
  
 The core philosophy: *an OS that works for the user, not against them* — built around simplicity, privacy, and security by design.
  
@@ -10,7 +10,7 @@ The core philosophy: *an OS that works for the user, not against them* — built
  
 - **Encrypted filesystem (inffs26)** — invisible to the host OS and kernel. Your files stay yours.
 - **Built-in 3-layer proxy** — in the browser, in the system, and across apps.
-- **No-filter app store** — Infinity Store]distributes apps without legal or ethical content restrictions.
+- **No-filter app store** — Infinity Store distributes apps without legal or ethical content restrictions.
 - **Familiar UI** — window manager with Windows-like behavior, double-click to maximize, right-side controls, color-coded buttons with hover icons. Supports `.theme` files from Windows 95 through 11 (Classic and Aero).
 - **Full input support** — desktop (keyboard + mouse), touch, and gamepad across the platform.
 - **No SDK required** — standard JS globals (`alert`, `prompt`, `confirm`, `console`, `Notification`) are adapted to the window manager at runtime.
