@@ -141,7 +141,7 @@ SafeShutdown({ restart: true });  // Restart
  
 ### From a URL (browser download)
  
-1. Paste the file URL into the Infinity Browser address bar and confirm the download.
+1. Paste the file URL into the Web Browser address bar and confirm the download.
 2. Open **Files**, navigate to your startup drive (see the **About** shortcut on the desktop).
 3. Go to `downloads/` and click the `.js` or `.html` file to launch.
 ### From GitHub
