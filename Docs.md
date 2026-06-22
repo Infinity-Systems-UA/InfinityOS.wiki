@@ -308,39 +308,3 @@ Runs the file with adapted `fs`, `ws`, and `path` Node libraries.
 SafeShutdown({ restart: false }); // Shut down
 SafeShutdown({ restart: true });  // Restart
 ```
- 
----
- 
-## Installing apps
- 
-### From a URL (browser download)
- 
-1. Paste the file URL into the Web Browser address bar and confirm the download.
-2. Open **Files**, navigate to your startup drive (see the **About** shortcut on the desktop).
-3. Go to `downloads/` and click the `.js` or `.html` file to launch.
-### From GitHub
- 
-```js
-gitClone("https://github.com/user/repo");
-```
- 
-Run this in the Terminal with the repository URL.
- 
-### From a Node library
- 
-```js
-npmInstall("library-name");
-```
- 
-Once installed, create a JS file and import with `require("library-name")`, then run it with `node("your-file.js")`. If the library isn't found, run `npmUpdate()` or restart the system.
- 
-### From Infinity Store (alternate repository)
- 
-Infinity Store's default repository is available in Europe, the US, and OmoCity. If you see an error screen (e.g. in China), press **"Connect to custom repository"** and enter a repository URL available in your region.
- 
----
- 
-## Configuration drive
- 
-The configuration media stores key-value text between reboots. This means you can uninstall an app without losing its keys, addresses, and settings — useful for updates without data loss.
- 
