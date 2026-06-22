@@ -31,94 +31,178 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 ## Window entries
 
 redefineAdaptations : function
-redefineNotifications : function
-redefineUSB : function
-applySystemConfig : function
-fore : function
-kill : function
-getScreenDiagonalInches : function
-buildDevProps : function
-safeShutdown : function
-loadTheme : function
-applyThemeToUI : function
-replaceTextInElements : function
-setTaskbarConfig : function
-getFileTypes : function
-getMasterVolume : function
-getShortcuts : function
-getNotification : function
-getCurrLang : function
-getCurrDLang : function
-getDevProps : function
-getDB : function
-getFs : function
-getIcns : function
-getFonts : function
-getWM : function
-getWBtheme : function
-chShortcuts : function
-overrideInFrame : function
-_ : function
-addIcon : function
-openApp : function
-addApp : function
-folderExists : function
-openMenu : function
-handleInspectScreen : function
-getApps : function
-isDbClosed : function
-dataURLtoBlob : function
-getExt : function
-serializeFile : function
-saveFileToDB : function
-loadFsFromDB : function
-applyTranslationsToDOM : function
-loadLanguage : function
-loadBackground : function
-loadLayout : function
-finishStartup : function
-fail : function
-firstStart : function
-setupFonts : function
-setupExtentions : function
-getMaxLS : function
-registerApps : function
-setContentEditableSelection : function
-rtfToHtml : function
-htmlToRtf : function
-Openf : function
-isFileAllowed : function
-getStorageUsageInfo : function
-formatBytes : function
-zipFolder : function
-unzipFile : function
-getMimeType : function
-getIcon : function
-performRename : function
-createIDB : function
-unmountDrive : function
-mountDrive : function
-handleCreateFile : function
-getAllFileSizes : function
-getIndexedDBUsage : function
-updateDiskQuotaUI : function
-getDisks : function
-node : function
-gitClone : function
-npmUpdate : function
-npmList : function
-npmInstall : function
-purgeDir : function
-deleteFile : function
-updateTime : function
-drawEditContextMenu : function
-updateBattery : function
-systemWorkers : object
-updateFonts : function
-icns : object
-sounds : object
-ActiveTerminals : object
 
+redefineNotifications : function
+
+redefineUSB : function
+
+applySystemConfig : function
+
+fore : function
+
+kill : function
+
+getScreenDiagonalInches : function
+
+buildDevProps : function
+
+safeShutdown : function
+
+loadTheme : function
+
+applyThemeToUI : function
+
+replaceTextInElements : function
+
+setTaskbarConfig : function
+
+getFileTypes : function
+
+getMasterVolume : function
+
+getShortcuts : function
+
+getNotification : function
+
+getCurrLang : function
+
+getCurrDLang : function
+
+getDevProps : function
+
+getDB : function
+
+getFs : function
+
+getIcns : function
+
+getFonts : function
+
+getWM : function
+
+getWBtheme : function
+
+chShortcuts : function
+
+overrideInFrame : function
+
+_ : function (Hint: used to translate strings by key)
+
+addIcon : function
+
+openApp : function
+
+addApp : function
+
+folderExists : function
+
+openMenu : function
+
+handleInspectScreen : function
+
+getApps : function
+
+isDbClosed : function
+
+dataURLtoBlob : function
+
+getExt : function
+
+serializeFile : function
+
+saveFileToDB : function
+
+loadFsFromDB : function
+
+applyTranslationsToDOM : function
+
+loadLanguage : function
+
+loadBackground : function
+
+loadLayout : function
+
+finishStartup : function
+
+firstStart : function
+
+setupFonts : function
+
+setupExtentions : function
+
+getMaxLS : function
+
+registerApps : function
+
+setContentEditableSelection : function
+
+rtfToHtml : function
+
+htmlToRtf : function
+
+Openf : function
+
+isFileAllowed : function
+
+getStorageUsageInfo : function
+
+formatBytes : function
+
+zipFolder : function
+
+unzipFile : function
+
+getMimeType : function
+
+getIcon : function
+
+performRename : function
+
+createIDB : function
+
+unmountDrive : function
+
+mountDrive : function
+
+handleCreateFile : function
+
+getAllFileSizes : function
+
+getIndexedDBUsage : function
+
+updateDiskQuotaUI : function
+
+getDisks : function
+
+node : function
+
+gitClone : function
+
+npmUpdate : function
+
+npmList : function
+
+npmInstall : function
+
+purgeDir : function
+
+deleteFile : function
+
+updateTime : function
+
+drawEditContextMenu : function
+
+updateBattery : function
+
+systemWorkers : object
+
+updateFonts : function
+
+icns : object
+
+sounds : object
+
+ActiveTerminals : object
  
 ## File system
  
