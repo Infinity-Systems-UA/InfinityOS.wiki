@@ -2,7 +2,6 @@
  
 Welcome to Infinity OS. This page covers the apps that come with the platform and how to get more of them.
  
----
  
 ## Built-in apps
  
