@@ -23,6 +23,8 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 | `parent.getDevProps()` | `devProps` | Device properties |
 | `parent.getIcns()` | `icns` | System icon set |
 | `parent.getFonts()` | `fonts` | Loaded fonts |
+| `parent.getUpTime()` | - | System Uptime |
+| - | `lastBoot` | Last boot |
 
 ## Window entries
 
