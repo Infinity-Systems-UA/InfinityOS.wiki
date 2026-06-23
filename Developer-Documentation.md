@@ -78,7 +78,9 @@ getWM : function
 
 getWBtheme : function
 
-chShortcuts : function
+getUpTime : function
+
+chKbrdLayout : function
 
 overrideInFrame : function
 
