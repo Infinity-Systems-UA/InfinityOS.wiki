@@ -16,7 +16,7 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 | `parent.getFileTypes()` | `FILE_TYPES` | Registered MIME types |
 | - | `FILE_ASSOC` | Registered associations between apps and file types |
 | `parent.getMasterVolume()` | `vol` | Master volume level |
-| `parent.getShortcuts()` | `currentKeyboardLayout` | Active keyboard shortcuts |
+| `parent.getKbrdLayout()` | `currentKeyboardLayout` | Active keyboard shortcuts |
 | `parent.getNotification()` | `notificationAPI` | Notification API instance |
 | `parent.getCurrLang()` | `currentLang` | Active UI language |
 | `parent.getCurrDLang()` | `dateLang` | Active date/time locale |
@@ -56,7 +56,7 @@ getFileTypes : function
 
 getMasterVolume : function
 
-getShortcuts : function
+getKbrdLayout : function
 
 getNotification : function
 
