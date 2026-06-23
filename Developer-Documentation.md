@@ -28,27 +28,27 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 
 ## Window entries
 
-redefineAdaptations : function
+redefineAdaptations : function (redefines alert, prompt, confirm, notification, onerror, showOpenFilePicker, showDirectoryPicker, window.open )
 
 redefineNotifications : function
 
 redefineUSB : function
 
-applySystemConfig : function
+applySystemConfig : function (need an argument - HTML iframe. Used to make apps use global css variables, system font, and few adaptations)
 
-fore : function
+fore : function (restores hidden window)
 
-kill : function
+kill : function (kills wirker or window)
 
 getScreenDiagonalInches : function
 
-buildDevProps : function
+buildDevProps : function (makes devProps constant)
 
-safeShutdown : function
+safeShutdown : function (uses an object: {restart: true/false}; manages power options excluding screen timeout)
 
-loadTheme : function
+loadTheme : function (loads theme, if set)
 
-applyThemeToUI : function
+applyThemeToUI : function (applies theme if class name or theme name is given)
 
 replaceTextInElements : function
 
@@ -86,7 +86,7 @@ chKbrdLayout : function
 
 overrideInFrame : function
 
-_ : function (Hint: used to translate strings by key)
+_ : function (Used to translate strings by key)
 
 addIcon : function
 
@@ -98,7 +98,7 @@ folderExists : function
 
 openMenu : function
 
-handleInspectScreen : function
+handleInspectScreen : function (used to make html snapshots of DOM or whole screen)
 
 getApps : function
 
@@ -122,9 +122,9 @@ loadBackground : function
 
 loadLayout : function
 
-finishStartup : function
+finishStartup : function (runs autoload scripts, hides the splash screen)
 
-firstStart : function
+firstStart : function (checks if OOBE should be shown or not)
 
 setupFonts : function
 
@@ -132,7 +132,7 @@ setupExtentions : function
 
 getMaxLS : function
 
-registerApps : function
+registerApps : function (registers apps and file types whuch can be opened by them aswell as app entry in apps array)
 
 setContentEditableSelection : function
 
@@ -140,11 +140,9 @@ rtfToHtml : function
 
 htmlToRtf : function
 
-Openf : function
+Openf : function (opens a file in a window. Requires 2 functions to update a file manager app, usually "null, null", file mime, obliviously file or its path (file.name), and drive type or name)
 
-isFileAllowed : function
-
-getStorageUsageInfo : function
+isFileAllowed : function (checks if the should be shown ir not; used when Files app is opened as file or folder picker)
 
 formatBytes : function
 
