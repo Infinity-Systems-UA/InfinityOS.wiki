@@ -85,7 +85,7 @@ Open **Infinity Store** from the desktop or system menu. Browse or search for an
  
 ### From a direct URL
  
-1. Paste the `.html` or `.js` file URL into the Infinity Browser address bar.
+1. Paste the `.html` or `.js` file URL into the Web Infinity address bar.
 2. Confirm the download when prompted.
 3. Open **Files**, go to your startup drive (check the **About** shortcut on the desktop to find it).
 4. Navigate to `downloads/` and click the file to launch it.
