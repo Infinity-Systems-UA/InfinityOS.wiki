@@ -311,4 +311,6 @@ SafeShutdown({ restart: true });  // Restart
 
 PowerManager.goToSleep() // Enter sleep mode defined by system power manager
 PowerManager.wakeUp() // Exit sleep mode defined by system power manager
+PowerManager.pause() // Turn off screen timeout.
+PowerManager.resume() // Turn on screen timeout.
 ```
