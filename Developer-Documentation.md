@@ -19,7 +19,8 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 | `parent.getKbrdLayout()` | `currentKeyboardLayout` | Active keyboard shortcuts |
 | `parent.getNotification()` | `notificationAPI` | Notification API instance |
 | `parent.getCurrLang()` | `currentLang` | Active UI language |
-| `parent.getCurrDLang()` | `dateLang` | Active date/time locale |
+| `parent.getCurrDisk()` | `currentDisk` | Mounted disk (fs source) |
+| `parent.getCurrDateLang()` | `dateLang` | Active date/time locale |
 | `parent.getDevProps()` | `devProps` | Device properties |
 | `parent.getIcns()` | `icns` | System icon set |
 | `parent.getFonts()` | `fonts` | Loaded fonts |
@@ -64,7 +65,9 @@ getNotification : function
 
 getCurrLang : function
 
-getCurrDLang : function
+getCurrDisk : function
+
+getCurrDateLang : function
 
 getDevProps : function
 
