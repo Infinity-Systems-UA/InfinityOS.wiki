@@ -308,4 +308,7 @@ Runs the file with adapted `fs`, `ws`, and `path` Node libraries.
 ```js
 SafeShutdown({ restart: false }); // Shut down
 SafeShutdown({ restart: true });  // Restart
+
+PowerManager.goToSleep() // Enter sleep mode defined by system power manager
+PowerManager.wakeUp() // Exit sleep mode defined by system power manager
 ```
