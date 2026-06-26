@@ -211,39 +211,39 @@ ActiveTerminals : object
  
 ```js
 const f = new File(["Hello"], "folder/file.extension", { type: "text/plain" });
-getFs().push(f);
-parent.saveFileToDB(f); // Use without `parent.` in a JS file (not HTML)
+getFs().push(f); // Use with `parent.` in an HTML file
+saveFileToDB(f); // Use with `parent.` in an HTML file
 ```
  
 ### Find a file
  
 ```js
-getFs().find(f => f.name == "path/to/file");
+getFs().find(f => f.name == "path/to/file"); // Use with `parent.` in an HTML file
 ```
  
 ### Delete a file
  
 ```js
-await deleteFile("path/to/file");
+await deleteFile("path/to/file"); // Use with `parent.` in an HTML file
 ```
  
 ### Delete a directory
  
 ```js
-await purgeDir("path/to/dir");
+await purgeDir("path/to/dir"); // Use with `parent.` in an HTML file
 ```
  
 ### Zip a folder
  
 ```js
 const compress = true;
-zipFolder("path/to/folder", compress);
+zipFolder("path/to/folder", compress); // Use with `parent.` in an HTML file
 ```
  
 ### Unzip an archive
  
 ```js
-unzipFile("path/to/archive.zip", "where/to/extract");
+unzipFile("path/to/archive.zip", "where/to/extract"); // Use with `parent.` in an HTML file
 ```
  
 ### Load a filesystem from DB
@@ -259,19 +259,19 @@ loadFsFromDB(); // Loads the media at DB_NAME into `fs`
 ### Open a file in a window
  
 ```js
-Openf(null, null, getMimeType(file), file);
+Openf(null, null, getMimeType(file), file); // Use with `parent.` in an HTML file
 ```
  
 ### Get a file's MIME type
  
 ```js
-getMimeType(file);
+getMimeType(file); // Use with `parent.` in an HTML file
 ```
  
-### Open an app by name
+### Open an app by name or by path with urlParams (system apps only; to open user apps with urlParams use Openf and provide file path into 4th argument)
  
 ```js
-openApp("Infinity Store");
+openApp("Infinity Store"); // Use with `parent.` in an HTML file
 ```
  
 ---
