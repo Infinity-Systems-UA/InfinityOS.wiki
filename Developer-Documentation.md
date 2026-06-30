@@ -11,7 +11,7 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 | `parent.getFs()` | `fs` | Mounted filesystem array |
 | `parent.getDB()` | `DB_NAME` | Current drive name |
 | - | `LAST_DB` | Last drive name |
-| `parent.getWM()` | `wm`| Window manager object (Mostly used in JS) |
+| `parent.getWM()` | `wm`| Window manager object which is used to create windows (Mostly used in JS). |
 | `parent.getWBtheme()` | `wbtheme` | Theme type used when creating window (mostly in JS)|
 | `parent.getFileTypes()` | `FILE_TYPES` | Registered MIME types |
 | - | `FILE_ASSOC` | Registered associations between apps and file types |
