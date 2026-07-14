@@ -28,182 +28,127 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 | - | `lastBoot` | Last boot |
 
 ## Window entries
-
-redefineAdaptations : function (redefines alert, prompt, confirm, notification, onerror, showOpenFilePicker, showDirectoryPicker, window.open )
-
+WinBox : function
+setImmediate : function
+clearImmediate : function
+JSZip : function
+marked : object
+TurndownService : function
+mammoth : object
+HTMLToDOCX : function
+escapeHtml : function
+redefineAdaptations : function
 redefineNotifications : function
-
-redefineUSB : function
-
-applySystemConfig : function (need an argument - HTML iframe. Used to make apps use global css variables, system font, and few adaptations)
-
-fore : function (restores hidden window)
-
-kill : function (kills wirker or window)
-
+updateSystemPopover : function
+detectMobile : function
+movePanelWidg : function
+getElementXPath : function
+applySystemConfig : function
+fore : function
+kill : function
 getScreenDiagonalInches : function
-
-buildDevProps : function (makes devProps constant)
-
-safeShutdown : function (uses an object: {restart: true/false}; manages power options excluding screen timeout)
-
-loadTheme : function (loads theme, if set)
-
-applyThemeToUI : function (applies theme if class name or theme name is given)
-
+buildDevProps : function
+safeShutdown : function
+loadTheme : function
+applyThemeToUI : function
 replaceTextInElements : function
-
-setTaskbarConfig : function
-
+setPanelConfig : function
 getFileTypes : function
-
+getUrlAssoc : function
 getMasterVolume : function
-
 getKbrdLayout : function
-
 getNotification : function
-
 getCurrLang : function
-
 getCurrDisk : function
-
 getCurrDateLang : function
-
 getDevProps : function
-
+getPerms : function
 getDB : function
-
 getFs : function
-
 getIcns : function
-
 getFonts : function
-
 getWM : function
-
 getWBtheme : function
-
 getUpTime : function
-
 chKbrdLayout : function
-
 overrideInFrame : function
-
-_ : function (Used to translate strings by key)
-
+regUrl : function
+_ : function
 addIcon : function
-
 openApp : function
-
 addApp : function
-
 folderExists : function
-
 openMenu : function
-
-handleInspectScreen : function (used to make html snapshots of DOM or whole screen)
-
+handleInspectScreen : function
 getApps : function
-
 isDbClosed : function
-
 dataURLtoBlob : function
-
 getExt : function
-
 serializeFile : function
-
 saveFileToDB : function
-
+fileFromRecord : function
 loadFsFromDB : function
-
 applyTranslationsToDOM : function
-
 loadLanguage : function
-
 loadBackground : function
-
 loadLayout : function
-
-finishStartup : function (runs autoload scripts, hides the splash screen)
-
-firstStart : function (checks if OOBE should be shown or not)
-
+finishStartup : function
+fail : function
+firstStart : function
 setupFonts : function
-
 setupExtentions : function
-
 getMaxLS : function
-
-registerApps : function (registers apps and file types whuch can be opened by them aswell as app entry in apps array)
-
+registerApps : function
+enterSleepMode : function
+exitSleepMode : function
+setPerm : function
+deleteApp : function
 setContentEditableSelection : function
-
 rtfToHtml : function
-
 htmlToRtf : function
-
-Openf : function (opens a file in a window. Requires 2 functions to update a file manager app, usually "null, null", file mime, obliviously file or its path (file.name), and drive type or name)
-
-isFileAllowed : function (checks if the should be shown ir not; used when Files app is opened as file or folder picker)
-
+makeApp : function
+Openf : function
+isFileAllowed : function
 formatBytes : function
-
 zipFolder : function
-
 unzipFile : function
-
 getMimeType : function
-
 getIcon : function
-
 performRename : function
-
 createIDB : function
-
 unmountDrive : function
-
 mountDrive : function
-
 handleCreateFile : function
-
 getAllFileSizes : function
-
 getIndexedDBUsage : function
-
 updateDiskQuotaUI : function
-
 getDisks : function
-
-node : function
-
 gitClone : function
-
+node : function
 npmUpdate : function
-
 npmList : function
-
 npmInstall : function
-
 purgeDir : function
-
 deleteFile : function
-
 updateTime : function
-
 drawEditContextMenu : function
-
 updateBattery : function
-
+updateNetwork : function
 systemWorkers : object
-
 updateFonts : function
-
+styles : string
 icns : object
-
 sounds : object
-
 ActiveTerminals : object
+currentFontBlobUrl : string
+_powerManagerListener : function
+allowUsage : object
+usageIntervalId : number
+generatedFontFaceCSS : string
+getInfo : function
+loadDisksList : function
+fileSize : string
+hideWinContentOnTransformCheck : object
  
 ## File system
  
