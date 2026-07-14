@@ -40,4 +40,4 @@ Infinity OS ships with a growing suite of first-party apps:
 ## Where to go next
  
 - 👤 **[User Help](User-Help)** — Learn about the ecosystem apps and how to install software.
-- 🛠️ **[Developer Documentation](Developer-Documentation)** — Kernel API reference, terminal commands, and porting guide.
+- 🛠️ **[Developer Documentation](Developer-Documentation-(JavaScript))** — Kernel API reference, terminal commands, and porting guide.
