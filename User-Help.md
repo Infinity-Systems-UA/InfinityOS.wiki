@@ -11,7 +11,7 @@ For each file or folder, Files shows: name, path, size, and last modified date. 
  
 You can customize what columns appear — by default only the filename is shown, but **Size** and **Last Modified** can be enabled in Settings. Files starting with `.` are treated as hidden; if 'show hidden files' option is checked, you will see them as semi-transparent.
  
-To set a wallpaper, right-click any image file in Files and choose **Set as wallpaper**.
+To set a wallpaper, right-click any image file in Files and choose **Set as BG**.
  
 ### Web Browser
  
