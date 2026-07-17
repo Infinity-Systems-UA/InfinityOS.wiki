@@ -27,7 +27,7 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 | `parent.getUpTime()` | - | System Uptime |
 | - | `lastBoot` | Last boot |
 
-## Window entries
+## Window entries (may be not updated in time, check existence from Terminal before use)
 WinBox : function
 setImmediate : function
 clearImmediate : function
@@ -204,7 +204,7 @@ loadFsFromDB(); // Loads the media at DB_NAME into `fs`
 ### Open a file in a window
  
 ```js
-Openf(null, null, getMimeType(file), file); // Use with `parent.` in an HTML file
+Openf( getMimeType(file), file, false); // Use with `parent.` in an HTML file. 3rd argument tells system core to use default app or not (useful when uts needed to open a file to run it, not in 3rd party editor)
 ```
  
 ### Get a file's MIME type
@@ -213,17 +213,11 @@ Openf(null, null, getMimeType(file), file); // Use with `parent.` in an HTML fil
 getMimeType(file); // Use with `parent.` in an HTML file
 ```
  
-### Open an app by name or by path with urlParams (system apps only; to open user apps with urlParams use Openf and provide file path into 4th argument)
+### Open an app by name or by path with urlParams (system apps only; to open user apps with urlParams use Openf and provide file path into 2nd argument)
  
 ```js
 openApp("Infinity Store"); // Use with `parent.` in an HTML file
 ```
- 
----
- 
-## Terminal commands
- 
-These run directly in the Infinity OS Terminal.
  
 ### Git
  
@@ -258,7 +252,7 @@ SafeShutdown({ restart: false }); // Shut down
 SafeShutdown({ restart: true });  // Restart
 
 PowerManager.goToSleep() // Enter sleep mode defined by system power manager
-PowerManager.wakeUp() // Exit sleep mode defined by system power manager
+PowerManager.wakeUp() // Exit sleep mode by system power manager
 PowerManager.pause() // Turn off screen timeout.
 PowerManager.resume() // Turn on screen timeout.
 ```
