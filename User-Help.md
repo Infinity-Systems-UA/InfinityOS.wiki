@@ -1,7 +1,7 @@
-Welcome to Infinity OS. This page covers the apps that come with the platform and how to get more of them.
+Welcome to Infinity OS. This page covers the system basics, apps that come with the platform and how to get more of them.
  
  
-## Built-in apps
+## Features for basic users out of the box
  
 ### Files
  
@@ -58,20 +58,7 @@ Designed to feel like familiar banking apps — a user in their 70s figured it o
  
 ### Infinity TV
  
-The first open video streaming platform built for Infinity OS.
- 
-### Grand Mafia 4
- 
-A 2D top-down action game (~300KB). Supports keyboard, gamepad, and touch controls.
- 
-- **SaveState™ 1.2** keeps saves stable across reinstalls (1.9 KB per save).
-- A dedicated resolution settings menu is planned for a future update.
-
-### VoxelCraft 1.8
- 
-A 3D voxel game. For best performance, reduce the map generation size in the settings. Supports keyboard, gamepad, and touch controls. A map generation settings menu is planned.
- 
-
+The first open video streaming platform (second is YouTube) built for Infinity OS.
  
 ---
  
@@ -87,7 +74,7 @@ Open **Infinity Store** from the desktop or system menu. Browse or search for an
  
 1. Paste the `.html` or `.js` file URL into the Web Infinity address bar.
 2. Confirm the download when prompted.
-3. Open **Files**, go to your startup drive (check the **About** shortcut on the desktop to find it).
+3. Open **Files**, go to your startup drive (check the **About** shortcut on the desktop to find it's name).
 4. Navigate to `downloads/` and click the file to launch it.
 ### From GitHub
  
@@ -106,5 +93,5 @@ Open **Infinity Store** from the desktop or system menu. Browse or search for an
  
 Files are saved on the **Infinity_OS_FS** partition by default. You can create additional partitions to isolate data between apps or projects. The **configuration drive** stores settings as key-value pairs and persists them across reboots and app reinstalls.
  
-The encrypted filesystem (**inffs26**) is not visible to the host OS or any other operating system by default. Your data cannot be read outside of Infinity OS.
+The encrypted filesystem (**inffs26**) is not visible to any other operating system by default. Your data cannot be read outside of Infinity OS.
  
