@@ -19,7 +19,7 @@ A full browser with a built-in **3-layer proxy** and **Infinity Search** — a s
  
 ### Terminal
  
-Runs JavaScript directly. Use it to install packages, clone repositories, run Node scripts, and interact with the filesystem via kernel commands. See [Developer Docs](Docs) for the full command reference.
+Runs JavaScript directly. Use it to install packages, clone repositories, run Node scripts, and interact with the filesystem via kernel commands. See [Developer Docs](Developer-Documentation-(JavaScript)) for the full command reference.
  
 
 ### Settings
@@ -29,6 +29,7 @@ System-wide configuration. Customize:
 - **Taskbar** — position (top or bottom) and height (30 px or 35 px).
 - **Display columns** in Files.
 - **Hidden files** visibility.
+
 ### Task Manager
  
 Shows running processes and memory usage.
