@@ -5,150 +5,32 @@ Infinity OS gives simple kernel API. Most standard JS globals (for example: `ale
 ## Kernel variables
  
 These are available directly by name in JS files and in the Terminal. In HTML apps, use the getter functions below.
- 
-| Getter (used in HTML apps) | Variable (used in JS apps and terminal) | Returns |
+ | Getter (used in HTML apps) | Variable (used in JS apps and terminal) | Returns |
 |---|---|---|
 | `parent.getFs()` | `fs` | Mounted filesystem array |
 | `parent.getDB()` | `DB_NAME` | Current drive name |
 | - | `LAST_DB` | Last drive name |
-| `parent.getWM()` | `wm`| Window manager object which is used to create windows (Mostly used in JS). |
-| `parent.getWBtheme()` | `wbtheme` | Theme type used when creating window (mostly in JS)|
-| `parent.getFileTypes()` | `FILE_TYPES` | Registered MIME types |
+| `parent.getWM()` | `wm` | Window manager object used to create and manage windows |
+| `parent.getWBtheme()` | `wbtheme` | Window border/theme style used when creating windows |
+| `parent.getFileTypes()` | `FILE_TYPES` | Registered MIME/file types |
 | - | `FILE_ASSOC` | Registered associations between apps and file types |
+| `parent.getUrlAssoc()` | `URL_ASSOC` | Registered URL protocol associations |
 | `parent.getMasterVolume()` | `vol` | Master volume level |
-| `parent.getKbrdLayout()` | `currentKeyboardLayout` | Active keyboard shortcuts |
+| `parent.getKbrdShortcutsLayout()` | `currentKeyboardLayout` | Active keyboard shortcuts/layout |
 | `parent.getNotification()` | `notificationAPI` | Notification API instance |
 | `parent.getCurrLang()` | `currentLang` | Active UI language |
-| `parent.getCurrDisk()` | `currentDisk` | Mounted disk (fs source) |
+| `parent.getCurrDisk()` | `currentDisk` | Currently mounted disk (filesystem source) |
 | `parent.getCurrDateLang()` | `dateLang` | Active date/time locale |
 | `parent.getDevProps()` | `devProps` | Device properties |
+| `parent.getPerms()` | `permissions` | Granted application permissions |
 | `parent.getIcns()` | `icns` | System icon set |
 | `parent.getFonts()` | `fonts` | Loaded fonts |
-| `parent.getUpTime()` | - | System Uptime |
-| - | `lastBoot` | Last boot |
-
-## Window entries (may be not updated in time, check existence from Terminal before use)
-WinBox : function
-setImmediate : function
-clearImmediate : function
-JSZip : function
-marked : object
-TurndownService : function
-mammoth : object
-HTMLToDOCX : function
-escapeHtml : function
-redefineAdaptations : function
-redefineNotifications : function
-updateSystemPopover : function
-detectMobile : function
-movePanelWidg : function
-getElementXPath : function
-applySystemConfig : function
-fore : function
-kill : function
-getScreenDiagonalInches : function
-buildDevProps : function
-safeShutdown : function
-loadTheme : function
-applyThemeToUI : function
-replaceTextInElements : function
-setPanelConfig : function
-getFileTypes : function
-getUrlAssoc : function
-getMasterVolume : function
-getKbrdLayout : function
-getNotification : function
-getCurrLang : function
-getCurrDisk : function
-getCurrDateLang : function
-getDevProps : function
-getPerms : function
-getDB : function
-getFs : function
-getIcns : function
-getFonts : function
-getWM : function
-getWBtheme : function
-getUpTime : function
-chKbrdLayout : function
-overrideInFrame : function
-regUrl : function
-_ : function
-addIcon : function
-openApp : function
-addApp : function
-folderExists : function
-openMenu : function
-handleInspectScreen : function
-getApps : function
-isDbClosed : function
-dataURLtoBlob : function
-getExt : function
-serializeFile : function
-saveFileToDB : function
-fileFromRecord : function
-loadFsFromDB : function
-applyTranslationsToDOM : function
-loadLanguage : function
-loadBackground : function
-loadLayout : function
-finishStartup : function
-fail : function
-firstStart : function
-setupFonts : function
-setupExtentions : function
-getMaxLS : function
-registerApps : function
-enterSleepMode : function
-exitSleepMode : function
-setPerm : function
-deleteApp : function
-setContentEditableSelection : function
-rtfToHtml : function
-htmlToRtf : function
-makeApp : function
-Openf : function
-isFileAllowed : function
-formatBytes : function
-zipFolder : function
-unzipFile : function
-getMimeType : function
-getIcon : function
-performRename : function
-createIDB : function
-unmountDrive : function
-mountDrive : function
-handleCreateFile : function
-getAllFileSizes : function
-getIndexedDBUsage : function
-updateDiskQuotaUI : function
-getDisks : function
-gitClone : function
-node : function
-npmUpdate : function
-npmList : function
-npmInstall : function
-purgeDir : function
-deleteFile : function
-updateTime : function
-drawEditContextMenu : function
-updateBattery : function
-updateNetwork : function
-systemWorkers : object
-updateFonts : function
-styles : string
-icns : object
-sounds : object
-ActiveTerminals : object
-currentFontBlobUrl : string
-_powerManagerListener : function
-allowUsage : object
-usageIntervalId : number
-generatedFontFaceCSS : string
-getInfo : function
-loadDisksList : function
-fileSize : string
-hideWinContentOnTransformCheck : object
+| `parent.getUpTime()` | - | System uptime (milliseconds since last boot) |
+| - | `lastBoot` | Boot timestamp (milliseconds since Unix epoch) |
+| `parent.getSysWorkers()` | `window.systemWorkers` | Registered system Web Workers |
+| `parent.getMutObsrvs()` | `window.systemObservers` | Registered system `MutationObserver` instances |
+| `parent.getPwrMan()` | `PowerManager` | Power management API |
+| `parent.getDesktopIcons()` | `desktopIcons` | Desktop icon registry/list |
  
 ## File system
  
