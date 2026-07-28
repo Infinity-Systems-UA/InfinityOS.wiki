@@ -13,10 +13,6 @@ You can customize what columns appear — by default only the filename is shown,
  
 To set a wallpaper, right-click any image file in Files and choose **Set as BG**.
  
-### Web Browser
- 
-A full browser with a built-in **3-layer proxy** and **Infinity Search** — a search engine with no content filters or censorship.
- 
 ### Terminal
  
 Runs JavaScript directly. Use it to install packages, clone repositories, run Node scripts, and interact with the filesystem via kernel commands. See [Developer Docs](Developer-Documentation-(JavaScript)) for the full command reference.
@@ -71,12 +67,6 @@ Open **Infinity Store** from the desktop or system menu. Browse or search for an
  
 > If you see an error screen (common in regions that block the default repository), press **"Connect to custom repository"** and enter a repository URL available in your region.
  
-### From a direct URL
- 
-1. Paste the `.html` or `.js` file URL into the Web Infinity address bar.
-2. Confirm the download when prompted.
-3. Open **Files**, go to your startup drive (check the **About** shortcut on the desktop to find it's name).
-4. Navigate to `downloads/` and click the file to launch it.
 ### From GitHub
  
 1. Open the **Terminal**.
