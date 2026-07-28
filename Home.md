@@ -29,7 +29,6 @@ Infinity OS ships with a growing suite of first-party apps:
 | **Settings** | System settings |
 | **Task Manager** | Process and memory overview |
 | **Infinity Store** | App store |
-| **Web Browser** | Browser with 3-layer proxy and Infinity Search |
 | **Terminal** | JS-capable terminal |
 | **Infinity Texts** | P2P messenger, no registration required |
 | **Infinity Wallet** | Crypto wallet (TRX, AVAX) |
