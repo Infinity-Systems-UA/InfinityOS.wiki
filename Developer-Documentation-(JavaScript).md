@@ -30,7 +30,7 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 | `parent.getSysWorkers()` | `window.systemWorkers` | Registered system Web Workers |
 | `parent.getMutObsrvs()` | `window.systemObservers` | Registered system `MutationObserver` instances |
 | `parent.getPwrMan()` | `PowerManager` | Power management API |
-| `parent.getWlanAdapter()` | `WlanAdapter` | WLAN management API |
+| `parent.getWlanUtils()` | `WlanUtils` | WLAN management API |
 | `parent.getDesktopIcons()` | `desktopIcons` | Desktop icon registry/list |
  
 ## File system
@@ -142,10 +142,10 @@ PowerManager.resume() // Turn on screen timeout.
 
 ## WLAN
 ```js
-await WlanAdapter.list() // List avaliable networks. Throws an error, if no adapter avaliable.
+await getWlanUtils.list() // List avaliable networks. Throws an error, if no adapter avaliable.
 
 /*
-root@infinity-os $> WlanAdapter.list()
+root@infinity-os $> getWlanUtils.list()
 [
   {
     "ssid": "Name here",
@@ -157,6 +157,6 @@ root@infinity-os $> WlanAdapter.list()
 root@infinity-os $>
 */
 
-await WlanAdapter.disconnect() // Disconnects from active WiFi network
-await WlanAdapter.connect(network.ssid, password); // Connects to WiFi netword by it's SSID and passphrase
+await getWlanUtils.disconnect() // Disconnects from active WiFi network
+await getWlanUtils.connect(network.ssid, password); // Connects to WiFi netword by it's SSID and passphrase
 ```
