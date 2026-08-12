@@ -98,7 +98,7 @@ The encrypted filesystem (**inffs26**) is not visible to any other operating sys
 | **System** | Save / Print / Find | `⌘ + S` / `⌘ + P` / `⌘ + F` | `Ctrl + S` / `Ctrl + P` / `Ctrl + F` |
 | **System** | Restart *(Desktop Menu)* | `⌘ + R` | `CTRL + R` |
 | **System** | Shutdown *(Desktop Menu)* | `⌘ + W` | `CTRL + W` |
-| **Window** | Active Window (WinBox) | `Option + F4` | `Alt + F4` |
+| **Window** | Close Active Window (WinBox) | `Option + F4` | `Alt + F4` |
 | **Text** | Undo | `⌘ + Z` | `Ctrl + Z` |
 | **Text** | Redo | `⌘ + Shift + Z` | `Ctrl + Shift + Z` |
 | **Text** | Cut | `⌘ + X` | `Ctrl + X` |
