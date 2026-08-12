@@ -85,25 +85,36 @@ Open **Infinity Store** from the desktop or system menu. Browse or search for an
 Files are saved on the **Infinity_OS_FS** partition by default. You can create additional partitions to isolate data between apps or projects. The **configuration drive** stores settings as key-value pairs and persists them across reboots and app reinstalls.
  
 The encrypted filesystem (**inffs26**) is not visible to any other operating system by default. Your data cannot be read outside of Infinity OS.
+## Keyboard shortcuts
 
-## Keyboard shortcuts:
+### Combinations
+
 | Scope | Action / Description | Mac Shortcut | Windows Shortcut |
 | :--- | :--- | :--- | :--- |
-| **System** | Open System Menu | `⌘` (Command) | `Win` |
 | **System** | Open Files app | `⌘ + E` | `Win + E` |
 | **System** | Open Run Dialog | `⌘ + Space` | `Win + R` |
 | **System** | Open Terminal app | `Ctrl + Option + T` | `Ctrl + Alt + T` |
-| **System** | Volume Down (-5%) | `F11` | `Volume Down` |
-| **System** | Volume Up (+5%) | `F10` | `Volume Up` |
 | **System** | Save / Print / Find | `⌘ + S` / `⌘ + P` / `⌘ + F` | `Ctrl + S` / `Ctrl + P` / `Ctrl + F` |
-| **System** | Restart *(Desktop Menu)* | `⌘ + R` | `CTRL + R` |
-| **System** | Shutdown *(Desktop Menu)* | `⌘ + W` | `CTRL + W` |
+| **System** | Restart *(Desktop Menu)* | `⌘ + R` | `Ctrl + R` |
+| **System** | Shutdown *(Desktop Menu)* | `⌘ + W` | `Ctrl + W` |
 | **Window** | Close Active Window (WinBox) | `Option + F4` | `Alt + F4` |
+
+### Text editing
+
+| Scope | Action / Description | Mac Shortcut | Windows Shortcut |
+| :--- | :--- | :--- | :--- |
 | **Text** | Undo | `⌘ + Z` | `Ctrl + Z` |
 | **Text** | Redo | `⌘ + Shift + Z` | `Ctrl + Shift + Z` |
 | **Text** | Cut | `⌘ + X` | `Ctrl + X` |
 | **Text** | Copy | `⌘ + C` | `Ctrl + C` |
 | **Text** | Paste | `⌘ + V` | `Ctrl + V` |
 | **Text** | Select All | `⌘ + A` | `Ctrl + A` |
+
+### Single-key shortcuts
+
+| Scope | Action / Description | Mac Shortcut | Windows Shortcut |
+| :--- | :--- | :--- | :--- |
+| **System** | Open System Menu | `⌘` | `Win` |
+| **System** | Volume Down (-5%) | `F11` | `Volume Down` |
+| **System** | Volume Up (+5%) | `F10` | `Volume Up` |
 | **Text / File** | Delete | `Del` | `Del` |
- 
