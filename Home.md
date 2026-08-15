@@ -40,4 +40,4 @@ Infinity OS ships with a growing suite of first-party apps:
 
 - 👤 **[User Help](User-Help)** - Learn about the ecosystem apps and how to install software.
 - 🛠️ **[Developer Documentation](Developer-Documentation-(JavaScript))** - General Kernel API reference, terminal commands, and porting guide.
-  - 🪟 **[Building Window Managers for Infinity OS](Developer-Guide:-Building-Window-Managers-for-Infinity-OS)** - Guide on building a Window Manager.
+  - 🪟 **[Building Window Managers for Infinity OS](https://github.com/Infinity-Systems-UA/InfinityOS/wiki/Developer-Guide:-Building-Window-Managers-for-Infinity-OS)** - Guide on building a Window Manager.
