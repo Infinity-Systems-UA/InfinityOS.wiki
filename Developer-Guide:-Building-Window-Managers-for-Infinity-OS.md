@@ -26,11 +26,12 @@ new wm(name, icon, options)
 | `html` | `string` | Direct HTML string content to render inside the body. |
 | `class` | `string \| Array<string>` | CSS classes applied to the window container (e.g. `'no-resize no-max'` or default class presets: `no-header`, `no-max`, `no-min`, `no-resize`, `no-close`, `no-move`). |
 | `x`, `y` | `number` | Initial screen coordinates (pixels or percentage depending on WM mode). |
-| `width`, `height` | `number` | Target dimensions. |
-| `minWidth` / `min-width` | `number` | Minimum width constraints. |
-| `maxWidth` / `max-width` | `number` | Maximum width constraints. |
-| `minHeight` / `min-height` | `number` | Minimum height constraints. |
-| `maxHeight` / `max-height` | `number` | Maximum height constraints. |
+| `width` | `number` or `string` | Target width |
+| `minwidth` | `number` | Minimum width constraints. |
+| `maxwidth` | `number` | Maximum width constraints. |
+| `height` | `number` or `string` | Target height |
+| `minheight`| `number` | Minimum height constraints. |
+| `maxheight`| `number` | Maximum height constraints. |
 
 ---
 
@@ -201,5 +202,3 @@ wm = InfinityWM;
 // const wm = class ...
 ```
 
-### Automatic Autoload
-Since the May update of Infinity Store, JS packages automatically bind to autoload upon installation.
