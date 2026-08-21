@@ -142,6 +142,7 @@ PowerManager.resume() // Turn on screen timeout.
 ```
 
 ## WLAN
+
 ```js
 await getWlanUtils().list() // List avaliable networks. Throws an error, if no adapter avaliable.
 
@@ -164,7 +165,7 @@ await getWlanUtils().connect(network.ssid, password); // Connects to WiFi networ
 
 ## Bluetooth
 Due to limited functionality of WebUSB API we suggest to use BluetoothUtils instead.
-```
+```js
 await getBTUtils().list() // Lists Bluetooth devices
 /*
 root@infinity-os $> BluetoothUtils.list()
@@ -184,7 +185,5 @@ await getBTUtils().connect(mac) // Connects to the device by MAC address
 await getBTUtils().pair(mac) // Pairs with the device by MAC address
 await getBTUtils().power(true) // Turns on/off the Bluetooth adapter
 await getBTUtils().disconnect(mac) // Disconnects from the device by MAC address
-
-
 ```
 
