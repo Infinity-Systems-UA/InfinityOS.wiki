@@ -31,6 +31,7 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 | `parent.getMutObsrvs()` | `window.systemObservers` | Registered system `MutationObserver` instances |
 | `parent.getPwrMan()` | `PowerManager` | Power management API |
 | `parent.getWlanUtils()` | `WlanUtils` | WLAN management API |
+| `parent.getBTUtils()` | `BluetoothUtils` | Bluetooth management API |
 | `parent.getDesktopIcons()` | `desktopIcons` | Desktop icon registry/list |
  
 ## File system
@@ -142,10 +143,10 @@ PowerManager.resume() // Turn on screen timeout.
 
 ## WLAN
 ```js
-await getWlanUtils.list() // List avaliable networks. Throws an error, if no adapter avaliable.
+await getWlanUtils().list() // List avaliable networks. Throws an error, if no adapter avaliable.
 
 /*
-root@infinity-os $> getWlanUtils.list()
+root@infinity-os $> getWlanUtils().list()
 [
   {
     "ssid": "Name here",
@@ -157,6 +158,33 @@ root@infinity-os $> getWlanUtils.list()
 root@infinity-os $>
 */
 
-await getWlanUtils.disconnect() // Disconnects from active WiFi network
-await getWlanUtils.connect(network.ssid, password); // Connects to WiFi netword by it's SSID and passphrase
+await getWlanUtils().disconnect() // Disconnects from active WiFi network
+await getWlanUtils().connect(network.ssid, password); // Connects to WiFi netword by it's SSID and passphrase
 ```
+
+## Bluetooth
+Due to limited functionality of WebUSB API we suggest to use BluetoothUtils instead.
+```
+await getBTUtils().list() // Lists Bluetooth devices
+/*
+root@infinity-os $> BluetoothUtils.list()
+[
+  {
+    "mac": "30:0E:D5:7D:85:78",
+    "name": "Wireless Controller",
+    "connected": false,
+    "paired": true
+  }
+]
+root@infinity-os $>
+*/
+
+await getBTUtils().scan(5) // Scan Bluetooth devices within given timeout in seconds
+await getBTUtils().connect(mac) // Connects to the device by MAC address
+await getBTUtils().pair(mac) // Pairs with the device by MAC address
+await getBTUtils().power(true) // Turns on/off the Bluetooth adapter
+await getBTUtils().disconnect(mac) // Disconnects from the device by MAC address
+
+
+```
+
