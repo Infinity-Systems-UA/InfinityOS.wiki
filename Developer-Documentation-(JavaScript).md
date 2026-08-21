@@ -185,5 +185,6 @@ await getBTUtils().connect(mac) // Connects to the device by MAC address
 await getBTUtils().pair(mac) // Pairs with the device by MAC address
 await getBTUtils().power(true) // Turns on/off the Bluetooth adapter
 await getBTUtils().disconnect(mac) // Disconnects from the device by MAC address
+await getBTUtils().status // Gets Bletooth adapter status which can be true or false
 ```
 
