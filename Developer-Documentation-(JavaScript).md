@@ -32,7 +32,9 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 | `parent.getPwrMan()` | `PowerManager` | Power management API |
 | `parent.getWlanUtils()` | `WlanUtils` | WLAN management API |
 | `parent.getBTUtils()` | `BluetoothUtils` | Bluetooth management API |
+| `parent.getScreenCaptUtils()` | `screenCaptUtils` | Screen Capture API alternative |
 | `parent.getDesktopIcons()` | `desktopIcons` | Desktop icon registry/list |
+
  
 ## File system
  
@@ -188,3 +190,12 @@ await getBTUtils().disconnect(mac) // Disconnects from the device by MAC address
 await getBTUtils().status // Gets Bletooth adapter status which can be true or false
 ```
 
+## Bluetooth
+Because there are not way to prevent runtime from showing capture dialog we suggest using screenCaptUtils.capture and screenCaptUtils.download to operate screen capturing.
+```js
+await getScreenCaptUtils().capture() // Captures the screen and returns Blob.
+await getScreenCaptUtils().download('downloads/scr.png') // Captures the screen and downloads File with given name (path).
+
+
+
+```
