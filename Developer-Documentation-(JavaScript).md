@@ -210,6 +210,7 @@ Because there are not way to prevent runtime from showing capture dialog we sugg
 ```js
 await getScreenCaptUtils().capture() // Captures the screen and returns Blob.
 await getScreenCaptUtils().download('downloads/scr.png') // Captures the screen and downloads File with given name (path).
+```
 
 ## Progress Window
 Progress window is made to show windowed progress bar showing copying, deleting, etc. 
