@@ -38,6 +38,21 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
  
 ## File system
  
+### Mount drive
+```js
+await mountDrive(name, version) // Version is INT. Only for IDBs.
+```
+
+### Unmount drive
+```js
+await unmountDrive(name)
+```
+
+### Format drive
+```js
+await formatDrive(name)
+```
+
 ### Create a file
  
 ```js
@@ -195,6 +210,25 @@ Because there are not way to prevent runtime from showing capture dialog we sugg
 ```js
 await getScreenCaptUtils().capture() // Captures the screen and returns Blob.
 await getScreenCaptUtils().download('downloads/scr.png') // Captures the screen and downloads File with given name (path).
+
+## Progress Window
+Progress window is made to show windowed progress bar showing copying, deleting, etc. 
+```
+const prg = new progress(title, value, max) // Max value is optional. Defaults to 100. Title is optional. Defaults to localized 'loading...'
+prg.setMax(2011);
+prg.oncancel = ()=> alert('GF')
+
+prg.setTitle('Downloading')
+prg.setValue(12);
+
+prg.setTitle('May')
+prg.setValue(5);
+
+prg.setTitle('Applying')
+prg.setValue(2011);
+
+prg.close(); 
+
 
 
 
