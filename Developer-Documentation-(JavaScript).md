@@ -229,8 +229,4 @@ prg.setTitle('Applying')
 prg.setValue(2011);
 
 prg.close(); 
-
-
-
-
 ```
