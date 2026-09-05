@@ -181,7 +181,7 @@ await getWlanUtils().connect(network.ssid, password); // Connects to WiFi networ
 ```
 
 ## Bluetooth
-Due to limited functionality of WebUSB API we suggest to use BluetoothUtils instead.
+Due to limited functionality of WebBluetooth API we suggest to use BluetoothUtils instead.
 ```js
 await getBTUtils().list() // Lists Bluetooth devices
 /*
@@ -205,7 +205,7 @@ await getBTUtils().disconnect(mac) // Disconnects from the device by MAC address
 await getBTUtils().status // Gets Bletooth adapter status which can be true or false
 ```
 
-## Bluetooth
+## screenCaptUtils
 Because there are not way to prevent runtime from showing capture dialog we suggest using screenCaptUtils.capture and screenCaptUtils.download to operate screen capturing.
 ```js
 await getScreenCaptUtils().capture() // Captures the screen and returns Blob.
