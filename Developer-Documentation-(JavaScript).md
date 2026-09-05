@@ -15,7 +15,7 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 | `parent.getFileTypes()` | `FILE_TYPES` | Registered MIME/file types |
 | - | `FILE_ASSOC` | Registered associations between apps and file types |
 | `parent.getUrlAssoc()` | `URL_ASSOC` | Registered URL protocol associations |
-| `parent.getMasterVolume()` | `vol` | Master volume level |
+| `parent.getMasterVolume()` | - | Master volume level |
 | `parent.getKbrdShortcutsLayout()` | `currentKeyboardLayout` | Active keyboard shortcuts/layout |
 | `parent.getNotification()` | `notificationAPI` | Notification API instance |
 | `parent.getCurrLang()` | `currentLang` | Active UI language |
