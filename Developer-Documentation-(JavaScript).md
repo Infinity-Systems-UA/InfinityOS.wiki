@@ -34,6 +34,7 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 | `parent.getBTUtils()` | `BluetoothUtils` | Bluetooth management API |
 | `parent.getScreenCaptUtils()` | `screenCaptUtils` | Screen Capture API alternative |
 | `parent.getDesktopIcons()` | `desktopIcons` | Desktop icon registry/list |
+| `parent.getArch()` | - | Approximate CPU architecture |
 
  
 ## File system
