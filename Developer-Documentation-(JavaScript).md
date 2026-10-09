@@ -231,3 +231,11 @@ prg.setValue(2011);
 
 prg.close(); 
 ```
+
+## Requesting autoload
+Regular websites and webapps don't have ability to open automatically, so we have made an api, so apps made for Infinity OS can do it:
+```
+requestAutoload()
+```
+It basically opens confirmation window just like any other native permission window in the system.
+User can allow or deny the request.
