@@ -42,7 +42,7 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
  
 ### Mount drive
 ```js
-await mountDrive(name, version) // Version is INT. Only for IDBs.
+await mountDrive(name, version) // Version is INT. Only for IDBs. Optional.
 ```
 
 ### Unmount drive
