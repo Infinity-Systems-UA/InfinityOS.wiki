@@ -1,4 +1,4 @@
-Infinity OS gives simple kernel API. Most standard JS globals (for example: `alert`, `prompt`, `confirm`, `console`, `Notification`, `print`, `location.search`, `documentPictureInPicture`) are adapted to the window manager at runtime — no SDK, no wrappers needed. The main thing to adapt when porting an app is **file I/O**, **Power Management**, **Node runtime** and **WM functions**.
+Infinity OS gives simple kernel API. Most standard JS globals (for example: `alert`, `prompt`, `confirm`, `console`, `Notification`, `print`, `location.search`, `documentPictureInPicture`) are adapted to the window manager at runtime — no SDK, no wrappers needed, no 'parent.' - Everything is written into runtime. The main thing to adapt when porting an app is **file I/O**, **Power Management**, **Node runtime** and **WM functions**.
  
 ---
  
