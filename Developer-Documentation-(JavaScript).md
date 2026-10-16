@@ -35,7 +35,8 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 | `parent.getScreenCaptUtils()` | `screenCaptUtils` | Screen Capture API alternative |
 | `parent.getDesktopIcons()` | `desktopIcons` | Desktop icon registry/list |
 | `parent.getArch()` | - | Approximate CPU architecture |
-| `parent.npmList()` | installedpkg | Installed NPM/NodeJS packages |
+| `parent.npmList()` | `installedpkg` | Installed NPM/NodeJS packages |
+| `parent.getWASM()` | `window.wasm` | Exported WASM functions |
  
 ## File system
  
