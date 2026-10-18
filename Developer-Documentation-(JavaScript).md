@@ -224,6 +224,12 @@ prg.oncancel = ()=> alert('GF')
 prg.setTitle('Downloading')
 prg.setValue(12);
 
+function fn(){
+alert('Cancelled!");
+}
+
+prg.setOnCancel(fn);
+
 prg.setTitle('May')
 prg.setValue(5);
 
