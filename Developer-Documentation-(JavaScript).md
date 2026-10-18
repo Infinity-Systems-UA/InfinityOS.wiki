@@ -78,7 +78,7 @@ await deleteFile("path/to/file"); // Use with `parent.` in an HTML file
 ### Delete a directory
  
 ```js
-await purgeDir("path/to/dir"); // Use with `parent.` in an HTML file
+await purgeDir("path/to/dir", false); // Use with `parent.` in an HTML file. True to show a progress window. Optional.
 ```
  
 ### Zip a folder
@@ -91,7 +91,7 @@ zipFolder("path/to/folder", compress); // Use with `parent.` in an HTML file
 ### Unzip an archive
  
 ```js
-unzipFile("path/to/archive.zip", "where/to/extract"); // Use with `parent.` in an HTML file
+unzipFile("path/to/archive.zip", "where/to/extract", false); // Use with `parent.` in an HTML file. True to show a progress window. Optional.
 ```
  
 ### Load a filesystem from DB
