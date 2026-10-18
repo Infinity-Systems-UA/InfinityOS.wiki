@@ -234,7 +234,7 @@ prg.close();
 ```
 
 ## Requesting autoload
-Regular websites and webapps don't have ability to open automatically, so we have made an api, so apps made for Infinity OS can do it:
+Regular websites and webapps don't have ability to open automatically, so we have made an API, so apps made for Infinity OS can do it:
 ```
 requestAutoload()
 ```
