@@ -128,24 +128,7 @@ openApp("Infinity Store"); // Use with `parent.` in an HTML file
 gitClone("https://github.com/user/repo");
 ```
  
-Clones a repository into the filesystem. Equivalent to `git clone`.
- 
-### Node.js packages
- 
-```js
-npmInstall("package-name");  // Install a package
-npmList();                   // List installed packages
-npmUpdate();                 // Update all packages
-```
- 
-### Run a JS file in Node mode
- 
-```js
-node("path/to/file.js");
-```
- 
-Runs the file with adapted `fs`, `ws`, and `path` Node libraries.
- 
+Clones a repository into the filesystem. Equivalent to `git clone`. 
 ---
  
 ## Power
@@ -246,3 +229,45 @@ requestAutoload()
 ```
 It basically opens confirmation window just like any other native permission window in the system.
 User can allow or deny the request.
+
+
+
+# Shared libraries documentation
+
+```js
+refreshLibs(); 
+```
+
+Updates all libraries
+
+## WASM shared libraries
+```js
+libUpdate(); // Update libraries list from system/shared/.
+libList(); // List WASM shared libraries
+```
+
+
+## NodeJS runtime
+
+### Core
+
+```js
+await getNodeEnv(); // Loads Node Environment (called on boot)
+getNodeEnvSync(); // Sync access. Only valid after getNodeEnv() has been awaited at least once
+```
+### Packages
+ 
+```js
+npmInstall("package-name");  // Install a package. Shell equivalent - 'npm install'.
+npmList();                   // List installed packages. Shell equivalent - 'npm list'
+npmUpdate();                 // Update all packages. Shell equivalent - 'npm update'
+```
+ 
+### Run a JS file in Node mode
+ 
+```js
+node("path/to/file.js");
+```
+ 
+Runs the file with adapted `fs`, `ws`, `events` and `path` Node libraries.
+
