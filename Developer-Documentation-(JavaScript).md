@@ -230,15 +230,13 @@ requestAutoload()
 It basically opens confirmation window just like any other native permission window in the system.
 User can allow or deny the request.
 
-
-
 # Shared libraries documentation
 
 ```js
 refreshLibs(); 
 ```
 
-Updates all libraries
+Updates all Node and WASM libraries.
 
 ## WASM shared libraries
 ```js
