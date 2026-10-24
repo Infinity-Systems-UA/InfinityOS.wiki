@@ -145,7 +145,9 @@ Openf( getMimeType(file), file, false); // Use with `parent.` in an HTML file. 3
 getMimeType(file); // Use with `parent.` in an HTML file
 ```
  
-### Open an app by name or by path with urlParams (system apps only; to open user apps with urlParams use Openf and provide file path into 2nd argument)
+### Open an app
+
+By name or by path with urlParams (system apps only; to open user apps with urlParams use Openf and provide file path into 2nd argument)
  
 ```js
 openApp("Infinity Store"); // Use with `parent.` in an HTML file
@@ -158,7 +160,7 @@ gitClone("https://github.com/user/repo");
 ```
  
 Clones a repository into the filesystem. Equivalent to `git clone`. 
----
+
  
 ## Power
  
