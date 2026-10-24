@@ -60,8 +60,9 @@ isRequiredIcon - makes user unable to remove, and move the icon.
 isShortcut - adds small badge with an arrow.
 
 ### OpenApp
-
+```js
 openApp(name, args)
+```
 name - can be object or string (see `apps` in terminal).
 args - args given to the system app. E.g. ```openApp('settings', 'keyboard')```
 
