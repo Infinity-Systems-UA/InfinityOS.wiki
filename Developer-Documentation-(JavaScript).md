@@ -40,12 +40,22 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
  
 ## General (use parent. if in HTML)
 
+### getScreenRefreshRate
+```js
+await getScreenRefreshRate(fix)
+```
+
+Returns screen refresh rate in Hz.
+fix - defaults to true. If false - returns raw value, if true - returns nearest standart rate. 
+
 ### AddIcon
 ```js
 addIcon(name, icon, onclick, { isRequiredIcon = false, isShortcut = false })
 ```
 Adds icon to the desktop, some Window Managers (like WinBox) support the 4th attribute, others just skip it. Avalibale in Infinity OS 24102026 or newer.
 name - string name.
+icon - icon URL or variable.
+onclick - function which be called when icon is clicked.
 isRequiredIcon - makes user unable to remove, and move the icon.
 isShortcut - adds small badge with an arrow.
 
