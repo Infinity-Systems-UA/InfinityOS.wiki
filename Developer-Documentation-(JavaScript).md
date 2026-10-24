@@ -38,6 +38,24 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 | `parent.npmList()` | `installedpkg` | Installed NPM/NodeJS packages |
 | `parent.getWASM()` | `window.wasm` | Exported WASM functions |
  
+## General (use parent. if in HTML)
+
+### AddIcon
+```js
+addIcon(name, icon, onclick, { isRequiredIcon = false, isShortcut = false })
+```
+Adds icon to the desktop, some Window Managers (like WinBox) support the 4th attribute, others just skip it. Avalibale in Infinity OS 24102026 or newer.
+name - string name.
+isRequiredIcon - makes user unable to remove, and move the icon.
+isShortcut - adds small badge with an arrow.
+
+### OpenApp
+
+openApp(name, args)
+name - can be object or string (see `apps` in terminal).
+args - args given to the system app. E.g. ```openApp('settings', 'keyboard')```
+
+
 ## File system
  
 ### Mount drive
