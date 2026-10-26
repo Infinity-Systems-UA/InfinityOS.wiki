@@ -71,7 +71,9 @@ args - args given to the system app. E.g. ```openApp('settings', 'keyboard')```
  
 ### Mount drive
 ```js
-await mountDrive(name, version) // Version is INT. Only for IDBs. Optional.
+await mountDrive(name, version, mode) 
+// Version is INT. Only for IDBs. Optional.
+// Mode is STR. Only 'readonly' or 'readwrite' or 'versionchange';
 ```
 
 ### Unmount drive
@@ -82,6 +84,11 @@ await unmountDrive(name)
 ### Format drive
 ```js
 await formatDrive(name)
+```
+
+### Change drive operation mode
+```js
+changeDriveMode(mode) // Mode is STR. Only 'readonly' or 'readwrite' or 'versionchange';
 ```
 
 ### Create a file
