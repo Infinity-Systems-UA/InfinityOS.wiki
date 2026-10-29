@@ -71,9 +71,10 @@ args - args given to the system app. E.g. ```openApp('settings', 'keyboard')```
  
 ### Mount drive
 ```js
-await mountDrive(name, version, mode) 
+await mountDrive(name, version, mode, force) 
 // Version is INT. Only for IDBs. Optional.
 // Mode is STR. Only 'readonly' or 'readwrite' or 'versionchange';
+// Force is BOOL. Used on boot. Optional. Defauts to false. Makes an IDB, if not found by name and startupDiskTYpe is 'indexedDB'.
 ```
 
 ### Unmount drive
