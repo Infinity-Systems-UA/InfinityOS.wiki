@@ -37,6 +37,7 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 | `parent.getArch()` | - | Approximate CPU architecture |
 | `parent.npmList()` | `installedpkg` | Installed NPM/NodeJS packages |
 | `parent.getWASM()` | `window.wasm` | Exported WASM functions |
+| `parent.getLocState()` | `locatorState` | Location state. If false - geolocation is inaccessible. |
  
 ## General (use parent. if in HTML)
 
