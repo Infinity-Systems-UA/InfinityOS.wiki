@@ -39,6 +39,7 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 | `parent.getWASM()` | `window.wasm` | Exported WASM functions |
 | `parent.getLocState()` | `locatorState` | Location state. If false - geolocation is inaccessible. |
 | `parent.get12HrDisplayMode()` | - | 12-hour display mode: true or false | 
+| `parent.getRunningApps()` | `runningApps` | Running HTML apps | 
 
 ## General (use parent. if in HTML)
 
