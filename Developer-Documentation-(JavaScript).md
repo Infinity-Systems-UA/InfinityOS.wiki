@@ -49,13 +49,13 @@ await getScreenRefreshRate(fix)
 ```
 
 Returns screen refresh rate in Hz.
-fix - defaults to true. If false - returns raw value, if true - returns nearest standart rate. 
+fix - defaults to true. If false - returns raw value, if true - returns nearest standard rate. 
 
 ### AddIcon
 ```js
 addIcon(name, icon, onclick, { isRequiredIcon = false, isShortcut = false })
 ```
-Adds icon to the desktop, some Window Managers (like WinBox) support the 4th attribute, others just skip it. Avalibale in Infinity OS 24102026 or newer.
+Adds icon to the desktop, some Window Managers (like WinBox and MobileShell from December 3rd) support the 4th attribute, others just skip it. Avalibale in Infinity OS 24102026 or newer.
 name - string name.
 icon - icon URL or variable.
 onclick - function which be called when icon is clicked.
@@ -77,7 +77,7 @@ args - args given to the system app. E.g. ```openApp('settings', 'keyboard')```
 await mountDrive(name, version, mode, force) 
 // Version is INT. Only for IDBs. Optional.
 // Mode is STR. Only 'readonly' or 'readwrite' or 'versionchange';
-// Force is BOOL. Used on boot. Optional. Defauts to false. Makes an IDB, if not found by name and startupDiskTYpe is 'indexedDB'.
+// Force is BOOL. Used on boot. Optional. Defauts to false. Makes an IDB, if not found by name and startupDiskType is 'indexedDB'.
 ```
 
 ### Unmount drive
