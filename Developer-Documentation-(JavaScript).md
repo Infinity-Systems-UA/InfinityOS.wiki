@@ -183,6 +183,7 @@ PowerManager.goToSleep() // Enter sleep mode defined by system power manager
 PowerManager.wakeUp() // Exit sleep mode by system power manager
 PowerManager.pause() // Turn off screen timeout.
 PowerManager.resume() // Turn on screen timeout.
+PowerManager.setScreenBrightness(val/max) // Set screen brightness. Avaliable from Infinity OS 02122026.
 ```
 
 ## WLAN
