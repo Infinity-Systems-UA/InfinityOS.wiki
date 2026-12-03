@@ -40,6 +40,8 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 | `parent.getLocState()` | `locatorState` | Location state. If false - geolocation is inaccessible. |
 | `parent.get12HrDisplayMode()` | - | 12-hour display mode: true or false | 
 | `parent.getRunningApps()` | `runningApps` | Running HTML apps | 
+| `parent.getUsedGadgets()` | `usedGadgets` | Desktop widgets (added) | 
+| `parent.getGadgets()` | `getGadgets` | Desktop gadgets (in `system/gadgets`) | 
 
 ## General (use parent. if in HTML)
 
@@ -265,6 +267,7 @@ prg.setValue(2011);
 prg.close(); 
 ```
 
+
 ## Requesting autoload
 Regular websites and webapps don't have ability to open automatically, so we have made an API, so apps made for Infinity OS can do it:
 ```
@@ -312,3 +315,12 @@ node("path/to/file.js");
  
 Runs the file with adapted `fs`, `ws`, `events` and `path` Node libraries.
 
+## Gadgets (Infinity OS 03122026 and up) 
+
+Gadgets are MS Windows mini-web-apps which are shown on desktop. Infinity OS support the original 2006 'Gadget' file format crucial metadata like author, name, version, and base with src and type attributes. Currently only WinBox (default) and mobileShell (partially) support Gadgets.
+
+## Gadget.loadAll()
+Loads all of the `.gadget` files from `system/gadgets/` folder into `gadgets` array.
+
+## Gadget.add(name, {x,y,title})
+Added a desktop gadget. Persists in `gadgets` Local Storage key and in `usedGadgets` array.
