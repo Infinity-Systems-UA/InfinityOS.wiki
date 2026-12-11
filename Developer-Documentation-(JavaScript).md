@@ -42,6 +42,7 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 | `parent.getRunningApps()` | `runningApps` | Running HTML apps | 
 | `parent.getUsedGadgets()` | `usedGadgets` | Desktop widgets (added) | 
 | `parent.getGadgets()` | `getGadgets` | Desktop gadgets (in `system/gadgets`) | 
+| `parent.getCursors()` | `window.curs` | System cursors | 
 
 ## General (use parent. if in HTML)
 
