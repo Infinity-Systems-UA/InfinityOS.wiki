@@ -277,6 +277,15 @@ requestAutoload()
 It basically opens confirmation window just like any other native permission window in the system.
 User can allow or deny the request.
 
+## Requesting Background Activity
+Regular websites and webapps don't have ability to ask for a permission to run in background if they don't use workers or other complicated methods, so we have made an API, so apps made for Infinity OS can do it:
+```
+requestBackgroundActivity()
+```
+It basically opens confirmation window just like any other native permission window in the system.
+User can allow or deny the request.
+
+
 # Shared libraries documentation
 
 ```js
