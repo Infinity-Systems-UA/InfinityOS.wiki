@@ -43,6 +43,8 @@ These are available directly by name in JS files and in the Terminal. In HTML ap
 | `parent.getUsedGadgets()` | `usedGadgets` | Desktop widgets (added) | 
 | `parent.getGadgets()` | `getGadgets` | Desktop gadgets (in `system/gadgets`) | 
 | `parent.getCursors()` | `window.curs` | System cursors | 
+| `parent.getGlobalMediaMeta()` | `window.globalMediaMeta` | Current track metadata (globalized Media Session) | 
+| `parent.getMediaActionHandlers()` | `window.globalMediaActionHandlers` | Current media keys handlers (globalized Media Session) | 
 
 ## General (use parent. if in HTML)
 
