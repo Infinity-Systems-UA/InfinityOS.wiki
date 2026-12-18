@@ -139,12 +139,6 @@ zipFolder("path/to/folder", compress); // Use with `parent.` in an HTML file
 unzipFile("path/to/archive.zip", "where/to/extract", false); // Use with `parent.` in an HTML file. True to show a progress window. Optional.
 ```
  
-### Load a filesystem from DB
- 
-```js
-loadFsFromDB(); // Loads the media at DB_NAME into `fs`
-```
- 
 ---
  
 ## Opening files and apps
